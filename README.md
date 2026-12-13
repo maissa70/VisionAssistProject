@@ -353,7 +353,7 @@ bash lancer_pi.sh http://IP_DU_PC:8000 --web-backend http://IP_DU_PC:8002
 
 ## Démo et captures
 
-- **Vidéo de démonstration** : [Démo.mp4](Démo.mp4), à la racine du dossier (528 Mo). Elle n'est pas versionnée dans Git, car elle dépasse la limite de 100 Mo de GitHub.
+- **Vidéo de démonstration** : [Démo.mp4](Démo.mp4), à la racine du dossier. Elle n'est pas versionnée dans Git, car elle dépasse la limite de 100 Mo de GitHub.
 - **Captures du dashboard** : lance le frontend avec `npm.cmd run dev -- --host 127.0.0.1 --port 15173 --strictPort`, puis `node tests/browser-smoke.mjs`. Les captures sont enregistrées dans `web/frontend/.qa/`, en quatre largeurs d'écran.
 - **Illustrations du produit** : [web/frontend/src/assets/photos/](web/frontend/src/assets/photos/).
 
