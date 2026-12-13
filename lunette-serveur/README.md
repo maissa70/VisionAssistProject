@@ -39,7 +39,7 @@ dite dans l'écouteur Bluetooth. Si le serveur ne répond pas, la Pi fait tourne
 ### 2. L'ESP32-CAM
 
 Arduino IDE → carte **AI Thinker ESP32-CAM**, Partition **Huge APP (3MB No OTA)**, vitesse 115200.
-Ouvre `esp32/visionassist_cam/visionassist_cam.ino`, vérifie la liste `RESEAUX` (nom et mot de passe du Wi-Fi ou du partage de connexion, en 2,4 GHz), téléverse avec la carte MB, puis retire la MB.
+Ouvre `esp32/visionassist_cam/visionassist_cam.ino`, renseigne `WIFI_SSID` et `WIFI_PASSWORD` (nom et mot de passe du Wi-Fi ou du partage de connexion, en 2,4 GHz), téléverse avec la carte MB, puis retire la MB.
 Test : `http://visionassist-cam.local/` affiche la photo et la distance.
 
 ### 3. La Raspberry Pi

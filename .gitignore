@@ -12,7 +12,7 @@ __pycache__/
 node_modules/
 dist/
 
-# Données générées
+# DonnÃ©es gÃ©nÃ©rÃ©es
 web/backend/uploads/
 *.db
 lunette-serveur/runs/
@@ -21,5 +21,8 @@ lunette-serveur/logs/
 lunette-serveur/resultats/
 lunette-serveur/resultat_etape1.jpg
 
-# Archive g�n�r�e pour la Pi
+# Archive générée pour la Pi
 lunette-serveur/visionassist-pi.zip
+
+# Vidéos (trop lourdes pour GitHub, > 100 Mo)
+*.mp4

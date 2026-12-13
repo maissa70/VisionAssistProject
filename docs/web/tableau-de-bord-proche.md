@@ -4,19 +4,19 @@ Le tableau de bord remplace la page de compte minimale à `/app`. La page d’ac
 
 ## Démarrer sous Windows
 
-Depuis la racine `visionassist`, avec Docker Desktop ouvert :
+Depuis le dossier `web`, avec Docker Desktop ouvert :
 
 ```powershell
 docker compose up -d
 cd backend
 .\venv\Scripts\python.exe -m pip install -r requirements.txt
 .\venv\Scripts\python.exe -m alembic upgrade head
-.\venv\Scripts\python.exe -m uvicorn app.main:app --reload --port 8000
+.\venv\Scripts\python.exe -m uvicorn app.main:app --reload --host 0.0.0.0 --port 8002
 ```
 
-Le fichier `backend/.env` existant doit définir `DATABASE_URL` (PostgreSQL du compose sur le port 5433) et `SECRET_KEY`.
+Le fichier `web/backend/.env` existant doit définir `DATABASE_URL` (PostgreSQL du compose sur le port 5433) et `SECRET_KEY`. Le backend écoute sur le port **8002** (le port 8000 est réservé au serveur YOLO) : `web/frontend/.env` doit contenir `VITE_API_URL=http://localhost:8002`.
 
-Dans un second terminal, depuis `visionassist` :
+Dans un second terminal, depuis `web` :
 
 ```powershell
 cd frontend
